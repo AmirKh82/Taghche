@@ -181,3 +181,18 @@ class Show_List_or_Create_Narrator(ListCreateAPIView):
 class Detail_or_Update_or_Del_Narrator_of_List(RetrieveUpdateDestroyAPIView):
     queryset = Narrator.objects.all()
     serializer_class = Narrator_Serializers
+
+
+# New view for displaying all books in HTML
+
+# def book_list_view(request):
+    # books = Book.objects.all()
+    # return render(request, 'book_list.html', {'books': books})
+
+
+def book_list_html(request):
+    books = Book.objects.all()
+    context = {
+        'books': books
+    }
+    return render(request, 'book_list.html', context)  

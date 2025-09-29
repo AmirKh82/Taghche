@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>All Books</title>
+</head>
+<body>
+    <h1>List of All Books</h1>
+
+    {% for books in book %}
+        <hr>
+        <p><strong>Name:</strong> {{ book.name }}</p>
+        <p><strong>Auther:</strong> {{ book.auther.name }}</p>
+        <p><strong>Category:</strong> {{ book.category.name }}</p>
+    {% endfor %}
+
+</body>
+</html>

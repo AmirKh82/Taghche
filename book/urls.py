@@ -6,6 +6,8 @@ from .views import Show_All_Category_List,Create_Category,Del_Category_of_List,U
 from .views import Show_All_Book_List,Create_Book,Del_Book_of_List,Update_Book_of_List,Detail_Book_of_List,Show_List_or_Create_Book,Detail_or_Update_or_Del_Book_of_List
 from .views import Show_All_Narrator_List,Create_Narrator,Del_Narrator_of_List,Update_Narrator_of_List,Detail_Narrator_of_List,Show_List_or_Create_Narrator,Detail_or_Update_or_Del_Narrator_of_List
 
+from .views import book_list_html
+
 urlpatterns = [
     path('show-auther-list',Show_All_Auther_List.as_view()),
     path('create-auther',Create_Auther.as_view()),
@@ -54,4 +56,6 @@ urlpatterns = [
     path('detail-narrator/<str:pk>',Detail_Narrator_of_List.as_view()),
     path('show-list-or-create-narrator',Show_List_or_Create_Narrator.as_view()), 
     path('detail-or-update-or-delete-narrator/<str:pk>',Detail_or_Update_or_Del_Narrator_of_List.as_view()),
+
+     path('html-list/', book_list_html, name='book-list-html'),
 ]
